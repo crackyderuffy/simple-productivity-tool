@@ -1,0 +1,38 @@
+# Simple Productivity Tools
+
+A small open-source project focused on simple tools that make everyday
+digital tasks easier.
+
+## About
+
+Simple Productivity Tools is an independent project currently in its
+early stages. The goal is to build lightweight, practical utilities with
+a clear interface and straightforward functionality.
+
+The project is being developed as a learning experience, with an
+emphasis on writing understandable code and improving the tools over
+time.
+
+## Goals
+
+-   Create small utilities for common everyday tasks.
+-   Keep the tools simple and easy to use.
+-   Improve reliability and usability through testing and feedback.
+-   Make the source code available for others to explore and contribute
+    to.
+
+## Project Status
+
+This project is a work in progress. Features and documentation may
+change as development continues.
+
+## Contributing
+
+Suggestions, bug reports, and contributions are welcome. If you have an
+idea for an improvement, feel free to open an issue or submit a pull
+request.
+
+## License
+
+A license has not yet been selected. Please check back for licensing
+information before reusing or distributing the code.
